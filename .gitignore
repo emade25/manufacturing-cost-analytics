@@ -13,8 +13,9 @@ venv/
 .env
 .env.*
 
-# Raw data pending redistribution permission
+# Exclude other CSV files but include the CC0 dataset
 data/*.csv
+!data/manufacturing_quality_decisions_10000.csv
 
 # Operating system files
 .DS_Store

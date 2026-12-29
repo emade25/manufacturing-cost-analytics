@@ -29,6 +29,27 @@ manufacturing costs.
 The analysis uses a publicly available Manufacturing Quality
 Decisions dataset containing operational, quality, and cost information.
 
+### Data Source and License
+
+- **Dataset:** Manufacturing Quality Decisions
+- **Author:** William Sewell
+- **Source:** [Kaggle](https://www.kaggle.com/datasets/williamsewell/manufacturing-quality-decisions)
+- **License:** [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/)
+- **Date retrieved:** November 2, 2026
+- **Dataset file:** `manufacturing_quality_decisions_10000.csv`
+
+The original dataset snapshot retrieved on November 2, 2026,
+is included in this repository to support reproducibility
+and maintain consistency with the reported analytical results.
+
+Future updates to the source dataset may differ from the
+version used in this analysis.
+
+Credit for the dataset belongs to its original creator.
+The analysis, statistical modeling, visualizations, and
+business recommendations were developed for this project.
+
+
 | Dataset Characteristic | Value |
 |---|---:|
 | Manufacturing events | 10,000 |
